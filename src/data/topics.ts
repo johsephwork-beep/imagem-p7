@@ -7,7 +7,7 @@ export const TOPICS: Topic[] = [
     description: 'Traumatismo Cranioencefálico — fraturas, hematomas, escalas de Glasgow',
     icon: 'Brain',
     color: '#EF4444',
-    questionCount: 18,
+    questionCount: 33,
     driveFileId: '155MQby7jWZ7xqkA9n0xvcfnhKAzf01Sb',
   },
   {
@@ -16,7 +16,7 @@ export const TOPICS: Topic[] = [
     description: 'Acidente Vascular Encefálico — isquêmico, hemorrágico, ASPECTS, trombectomia',
     icon: 'Activity',
     color: '#6366F1',
-    questionCount: 15,
+    questionCount: 39,
     driveFileId: '1S2Rha4MbX9UC0ns9Do2Hb1H70RUyGAyJ',
   },
   {
